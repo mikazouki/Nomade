@@ -1,5 +1,46 @@
 # Nomade
 
+*[Français plus bas](#nomade-fr)*
+
+Nomade is a Windows desktop app that brings your **achievements and trophies** from Steam, Xbox, PlayStation, GOG and RetroAchievements into one place, and tells you what to finish first.
+
+Everything stays **on your computer**: the library is a local database and your credentials are kept in the Windows credential vault.
+
+## What it does
+
+- **One library** for all your accounts, with progress, ranks (S, A, B, C) and overall completion.
+- **Sync** manually or automatically, with a notification when new achievements are found. Very large accounts (thousands of games) are handled: unchanged games are skipped.
+- **Game page**: achievement list, rarity, "easy" achievements, notes, tags, description and screenshots.
+- **Personal goals**, level and XP, activity over the last weeks.
+- **In-game overlay** with a keyboard shortcut.
+- **Backups and restore** of the library, separate profiles, reset without losing your connected accounts.
+- **File manager**: installed games (Steam, GOG, Epic, EA app, Ubisoft Connect, Battle.net, Xbox, Rockstar), disk space used and folder.
+- **Light and dark themes**, several colors and a custom color, accessibility (color blindness, text size), controller support.
+- **French and English**, picked automatically from the Windows language.
+- **Completion times** (optional) from IGDB, with your own free Twitch key.
+
+## Data and privacy
+
+- The library, notes and preferences stay on your PC.
+- Sign-in tokens (Steam, Xbox, PlayStation, GOG, RetroAchievements, IGDB) are stored in the Windows credential vault.
+- The app only contacts the services it needs (platforms, Steam and GOG stores, IGDB if you turn it on).
+
+## Status
+
+Personal project, still in development. The source code is not published here for now.
+
+## Credits
+
+Game data comes from Steam, Xbox, PlayStation Network, GOG, RetroAchievements and, for completion times, [IGDB.com](https://www.igdb.com).
+
+Not affiliated with Valve, Microsoft, Sony, GOG or Twitch. Brand names belong to their owners.
+
+---
+
+<a id="nomade-fr"></a>
+
+# Nomade (français)
+
 Nomade est une application de bureau Windows qui réunit tes **succès et trophées** Steam, Xbox, PlayStation, GOG et RetroAchievements au même endroit, et te dit quoi finir en premier.
 
 Tout reste **sur ton ordinateur** : la bibliothèque est une base locale et les identifiants sont rangés dans le coffre d'identifiants de Windows.
